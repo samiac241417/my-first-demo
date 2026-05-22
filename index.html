@@ -1,11 +1,623 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First repository</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Samia| Developer Portfolio</title>
+
+  <!-- Tailwind CSS + DaisyUI -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
 </head>
-<body>
+
+<body class="m-0 p-0">
+    <!-- header starts here -->
+   <header class="flex bg-[#FFF8F3] gap-[20px]">
+      <div>
+        <img
+          class="mt-[40px] ml-[25px] mb-[25px] mr-[70px] h-[554px]"
+          src="portfolio-resources-main/images/developer.png"
+          alt=""
+        />
+      </div>
+      <div>
+        <nav class="grid grid-cols-2 items-center mt-[50px] mr-[230px]">
+          <div>
+            <h1 class="font-bold text-[45px] mr-[630px]" style="font-family: 'Playfair Display', serif;">
+              Sam<span class="text-[#FD6E0A]">𝒾</span>a
+            </h1>
+          </div>
+          <div class="flex items-center ml-[80px]">
+            <p class="mr-[30px] text-[#474747]">portfolio</p>
+            <p class="mr-[50px] text-[#474747]">Blog</p>
+            <a class="mr-[50px] text-[#474747]" href="https://github.com">GitHub</a>
+            <button class="btn bg-[#FD6E0A] text-white font-bold text-[20px]">
+              Hire Me
+            </button>
+          </div>
+        </nav>
+        <section class="flex items-center">
+          <div>
+            <p class="font-bold text-[45px] text-[#474747]">Hi, I Am</p>
+            <h1 class="font-bold text-[85px]">Samia Alam Mim</h1>
+            <h3 class="text-2xl text-purple-500 font-semibold mt-2">
+  <span id="typing"></span>
+</h3>
+            <p class="text-[#757575] mb-[30px]">
+              Shot what able cold new see hold.Friendly as an betrayed formerly
+              she. Morning because as to society behaved moments.
+            </p>
+            <div>
+             <a href="portfolio-resources-main/cv/Samia-CV.pdf" download>
+  <button class="btn bg-[#FD6E0A] hover:bg-orange-600 hover:scale-105 transition-all duration-300 text-white font-bold text-[20px] rounded-full px-8 border-none shadow-lg">
+    <i class="fa-solid fa-download mr-2"></i>
+    Download CV
+  </button>
+</a>
+            <button class="btn border-2 border-[#FD6E0A] text-[#FD6E0A] bg-transparent hover:bg-[#FD6E0A] hover:text-white transition-all duration-300 px-8 rounded-full">
+  Contact
+</button>  
+            </div>
+          </div>
+          <div  class="mr-[0px] pr-[0px]">
+            <img
+ class="w-full h-[400px] object-cover rounded-2xl"
+ src="/samia.png" 
+ alt=""
+/>
+          </div>
+        </section>
+      </div>
+    </header>
+
+  <!-- MAIN -->
+  <main class="max-w-7xl mx-auto w-full px-6 lg:px-20">
+
+     <!-- ABOUT SECTION -->
     
+<section class="group relative overflow-hidden rounded-3xl py-16 lg:py-20 px-6 lg:px-24 text-center mt-28 bg-gradient-to-br from-[#FFF8F3] via-white to-[#FFF8F3] shadow-xl hover:bg-[#FD6E0A] hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 w-full cursor-pointer">
+
+  <!-- Background Glow -->
+  <div class="absolute top-0 right-0 w-64 h-64 bg-orange-200 rounded-full opacity-20 blur-3xl"></div>
+
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-orange-100 rounded-full opacity-20 blur-3xl"></div>
+
+  <div class="relative z-10 max-w-5xl mx-auto">
+
+    <!-- Heading -->
+    <div class="mb-10">
+
+      <h2 class="text-5xl lg:text-6xl font-extrabold bg-gradient-to-r from-gray-800 via-orange-600 to-orange-500 bg-clip-text text-transparent inline-block group-hover:text-white group-hover:bg-none transition duration-300">
+
+        About Me
+
+      </h2>
+
+      <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-300 mx-auto mt-4 rounded-full group-hover:bg-white transition duration-300"></div>
+
+    </div>
+
+    <!-- Description -->
+    <div class="max-w-3xl mx-auto mb-14">
+
+      <div class="relative">
+
+        <div class="absolute left-0 top-0 bottom-0 w-1 bg-orange-400 rounded-full group-hover:bg-white transition duration-300"></div>
+
+        <p class="text-gray-600 text-lg leading-relaxed pl-6 italic group-hover:text-white transition duration-300">
+
+        “Web developer passionate about building clean, responsive, and user-centered digital experiences.”
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- INFO CARDS -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- CARD 1 -->
+      <div class="group/card bg-white rounded-2xl p-6 shadow-md hover:bg-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-orange-100">
+
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover/card:bg-white transition-colors duration-300">
+
+          <i class="fa-solid fa-user text-orange-500 text-xl"></i>
+
+        </div>
+
+        <p class="text-gray-400 text-sm uppercase tracking-wide mb-1 group-hover/card:text-white transition">
+          Name
+        </p>
+
+        <h4 class="font-bold text-xl text-gray-800 group-hover/card:text-white transition">
+          Samia Alam Mim
+        </h4>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="group/card bg-white rounded-2xl p-6 shadow-md hover:bg-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-orange-100">
+
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover/card:bg-white transition-colors duration-300">
+
+          <i class="fa-solid fa-envelope text-orange-500 text-xl"></i>
+
+        </div>
+
+        <p class="text-gray-400 text-sm uppercase tracking-wide mb-1 group-hover/card:text-white transition">
+          Email
+        </p>
+
+        <h4 class="font-bold text-base text-gray-800 break-all group-hover/card:text-white transition">
+          c241417@ugrad.iiuc.ac.bd
+        </h4>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="group/card bg-white rounded-2xl p-6 shadow-md hover:bg-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-orange-100">
+
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover/card:bg-white transition-colors duration-300">
+
+          <i class="fa-solid fa-code text-orange-500 text-xl"></i>
+
+        </div>
+
+        <p class="text-gray-400 text-sm uppercase tracking-wide mb-1 group-hover/card:text-white transition">
+          Specialty
+        </p>
+
+        <h4 class="font-bold text-xl text-gray-800 group-hover/card:text-white transition">
+          Web Developer
+        </h4>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="group/card bg-white rounded-2xl p-6 shadow-md hover:bg-orange-500 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-orange-100">
+
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover/card:bg-white transition-colors duration-300">
+
+          <i class="fa-solid fa-location-dot text-orange-500 text-xl"></i>
+
+        </div>
+
+        <p class="text-gray-400 text-sm uppercase tracking-wide mb-1 group-hover/card:text-white transition">
+          Location
+        </p>
+
+        <h4 class="font-bold text-xl text-gray-800 group-hover/card:text-white transition">
+          Chattogram, Bangladesh
+        </h4>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+    
+    <!-- WHAT I DO -->
+<section class="mt-28 w-full">
+
+  <div class="text-center mb-12">
+    <h2 class="text-4xl lg:text-5xl font-extrabold mb-4 bg-gradient-to-r from-gray-800 to-orange-600 bg-clip-text text-transparent">
+      What I Do
+    </h2>
+
+    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-300 mx-auto rounded-full mb-5"></div>
+
+    <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+      I have more than 3 years experience building software for clients all over the world.
+    </p>
+  </div>
+
+  <!-- CARDS -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+
+  <!-- CARD 1 -->
+  <div class="group bg-white shadow-xl rounded-2xl p-7 hover:bg-[#FD6E0A] hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border border-gray-100 cursor-pointer">
+
+    <div class="w-16 h-16 rounded-full bg-orange-100 flex items-center justify-center mb-5 group-hover:bg-white transition">
+      <i class="fa-brands fa-js text-yellow-400 text-4xl"></i>
+    </div>
+
+    <h3 class="text-2xl font-bold mb-3 text-gray-800 group-hover:text-white transition">
+      JavaScript
+    </h3>
+
+    <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+      I create interactive and dynamic websites using JavaScript.
+    </p>
+
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="group bg-white shadow-xl rounded-2xl p-7 hover:bg-[#FD6E0A] hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border border-gray-100 cursor-pointer">
+
+    <div class="w-16 h-16 rounded-full bg-orange-100 flex items-center justify-center mb-5 group-hover:bg-white transition">
+      <i class="fa-solid fa-c text-blue-500 text-4xl"></i>
+    </div>
+
+    <h3 class="text-2xl font-bold mb-3 text-gray-800 group-hover:text-white transition">
+      C Language
+    </h3>
+
+    <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+      I solve programming problems and build strong logic using C language.
+    </p>
+
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="group bg-white shadow-xl rounded-2xl p-7 hover:bg-[#FD6E0A] hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border border-gray-100 cursor-pointer">
+
+    <div class="w-16 h-16 rounded-full bg-orange-100 flex items-center justify-center mb-5 group-hover:bg-white transition">
+      <i class="fa-solid fa-code text-purple-500 text-4xl"></i>
+    </div>
+
+    <h3 class="text-2xl font-bold mb-3 text-gray-800 group-hover:text-white transition">
+      C++
+    </h3>
+
+    <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+      I solve problems and build logic using C++ with OOP concepts.
+    </p>
+
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="group bg-white shadow-xl rounded-2xl p-7 hover:bg-[#FD6E0A] hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border border-gray-100 cursor-pointer">
+
+    <div class="w-16 h-16 rounded-full bg-orange-100 flex items-center justify-center mb-5 group-hover:bg-white transition">
+      <i class="fa-solid fa-database text-green-500 text-4xl"></i>
+    </div>
+
+    <h3 class="text-2xl font-bold mb-3 text-gray-800 group-hover:text-white transition">
+      MySQL
+    </h3>
+
+    <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+      I manage and query databases using MySQL with strong SQL concepts.
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+    <!-- LEARNING JOURNEY -->
+    <div class="w-full mt-28">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl lg:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-slate-800 via-orange-500 to-red-600 bg-clip-text text-transparent">
+          Learning Journey
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-red-500 mx-auto rounded-full mt-4"></div>
+        <p class="text-gray-500 mt-5 text-sm uppercase tracking-widest">
+          <i class="fa-regular fa-compass mr-2 text-orange-500"></i>
+          Explore my skills & learning resources
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+        <!-- LEFT: Skills Card -->
+        <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-orange-100 hover:-translate-y-2 transition-all duration-500">
+          <div class="flex items-center justify-between mb-8">
+            <h3 class="text-3xl lg:text-4xl font-bold text-gray-800">
+              <i class="fa-solid fa-code mr-3 text-orange-500"></i>
+              Skills
+            </h3>
+            <div class="bg-orange-100 rounded-full px-3 py-1 text-xs font-semibold text-orange-600">5 Skills</div>
+          </div>
+          <div class="space-y-5">
+            <div class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 cursor-pointer">
+              <span class="font-semibold text-gray-700 hover:text-orange-500 flex items-center gap-2">
+                <i class="fa-solid fa-bullhorn text-orange-400 text-sm w-5"></i>Digital Marketing
+              </span>
+              <span class="text-xs text-orange-500"><i class="fa-regular fa-star"></i></span>
+            </div>
+            <div class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 cursor-pointer">
+              <span class="font-semibold text-gray-700 hover:text-orange-500 flex items-center gap-2">
+                <i class="fa-solid fa-chart-line text-orange-400 text-sm w-5"></i>Binary Trading
+              </span>
+              <span class="text-xs text-orange-500"><i class="fa-regular fa-clock"></i></span>
+            </div>
+            <div class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 cursor-pointer">
+              <span class="font-semibold text-gray-700 hover:text-orange-500 flex items-center gap-2">
+                <i class="fa-brands fa-html5 text-orange-400 text-sm w-5"></i>HTML / CSS
+              </span>
+              <span class="text-xs text-orange-500"><i class="fa-regular fa-gem"></i></span>
+            </div>
+            <div class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 cursor-pointer">
+              <span class="font-semibold text-gray-700 hover:text-orange-500 flex items-center gap-2">
+                <i class="fa-brands fa-js text-orange-400 text-sm w-5"></i>JavaScript
+              </span>
+              <span class="text-xs text-orange-500"><i class="fa-regular fa-fire"></i> </span>
+            </div>
+            <div class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 cursor-pointer">
+              <span class="font-semibold text-gray-700 hover:text-orange-500 flex items-center gap-2">
+                <i class="fa-solid fa-microchip text-orange-400 text-sm w-5"></i>C / C++
+              </span>
+              <span class="text-xs text-orange-500"><i class="fa-regular fa-lightbulb"></i></span>
+            </div>
+          </div>
+         <div class="mt-8 pt-4 border-t border-gray-100 text-xs text-gray-400 flex items-center gap-2">
+  <i class="fa-regular fa-circle-check text-orange-400"></i>
+  <span>Continuously learning & improving</span>
+</div>
+        </div>
+
+        <!-- RIGHT: Resources Card -->
+        <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-orange-100 hover:-translate-y-2 transition-all duration-500">
+          <div class="flex items-center justify-between mb-8">
+            <h3 class="text-3xl lg:text-4xl font-bold text-gray-800">
+              <i class="fa-solid fa-link mr-3 text-orange-500"></i>
+              Resources
+            </h3>
+            <div class="bg-orange-100 rounded-full px-3 py-1 text-xs font-semibold text-orange-600">5 Resources</div>
+          </div>
+          <div class="space-y-5">
+           <a href="https://www.facebook.com/share/18pfcC3KxN/" target="_blank" class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 group">
+  <span class="font-medium text-orange-600 group-hover:text-orange-700">
+    <i class="fa-brands fa-facebook mr-3 text-blue-500"></i>Digital Marketing Learning (Facebook)
+  </span>
+  <i class="fa-solid fa-arrow-right text-orange-400 opacity-0 group-hover:opacity-100 transition"></i>
+</a>
+            <a href="https://youtu.be/TATJNkRoDJQ?si=StOKOfUH8R29_WOt" class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 group">
+              <span class="font-medium text-orange-600 group-hover:text-orange-700"><i class="fa-brands fa-youtube mr-3 text-red-500"></i>Binary Trading Learning (YouTube)</span>
+              <i class="fa-solid fa-arrow-right text-orange-400 opacity-0 group-hover:opacity-100 transition"></i>
+            </a>
+            <a href="https://youtu.be/HcOc7P5BMi4?si=fO_LgyJY7a0ho2-a" class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 group">
+              <span class="font-medium text-orange-600 group-hover:text-orange-700"><i class="fa-brands fa-youtube mr-3 text-red-500"></i>HTML & CSS Learning (YouTube)</span>
+              <i class="fa-solid fa-arrow-right text-orange-400 opacity-0 group-hover:opacity-100 transition"></i>
+            </a>
+            <a href="https://youtu.be/xpP5L1NuMQU?si=FOq7FEtEoWbBF7KY" class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 group">
+              <span class="font-medium text-orange-600 group-hover:text-orange-700"><i class="fa-brands fa-youtube mr-3 text-red-500"></i>JavaScript Learning (YouTube)</span>
+              <i class="fa-solid fa-arrow-right text-orange-400 opacity-0 group-hover:opacity-100 transition"></i>
+            </a>
+            <a href="https://youtu.be/0T4mPpbNs_8?si=CWQJFRi3GBKrl3Cq" class="border-b border-gray-200 pb-3 flex items-center justify-between hover:border-orange-500 hover:translate-x-2 transition-all duration-300 group">
+              <span class="font-medium text-orange-600 group-hover:text-orange-700"><i class="fa-brands fa-youtube mr-3 text-red-500"></i>C / C++ Programming Learning (YouTube)</span>
+              <i class="fa-solid fa-arrow-right text-orange-400 opacity-0 group-hover:opacity-100 transition"></i>
+            </a>
+          </div>
+          <div class="mt-8 pt-4 border-t border-gray-100 text-xs text-gray-400 flex items-center gap-2">
+            <i class="fa-regular fa-clock text-orange-400"></i> Last updated: 2026 • All resources active
+          </div>
+        </div>
+
+      </div>
+    </div>
+    
+      <!-- AWARDS SECTION -->
+<div class="mt-28 w-full">
+
+  <div class="text-center mb-16">
+    <h2 class="text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gray-800 to-orange-600 bg-clip-text text-transparent">
+      Awards & Achievements
+    </h2>
+
+    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-300 mx-auto rounded-full mt-4"></div>
+
+    <p class="text-gray-500 mt-5 text-lg">
+      Recognition & accomplishments from my learning journey.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    <!-- Award 1 -->
+    <div class="group bg-white shadow-xl rounded-2xl p-8 border border-orange-100 hover:bg-orange-500 hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 cursor-pointer">
+
+      <div class="flex items-center gap-4 mb-5">
+
+        <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center group-hover:bg-white transition">
+          <i class="fa-solid fa-trophy text-orange-500 text-2xl"></i>
+        </div>
+
+        <div>
+          <h3 class="text-2xl font-bold text-gray-800 group-hover:text-white transition">
+            Best Project Award
+          </h3>
+
+          <p class="text-orange-500 font-semibold group-hover:text-white transition">
+            2025
+          </p>
+        </div>
+
+      </div>
+
+      <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+        Received recognition for developing a creative and responsive web project with modern UI design.
+      </p>
+
+    </div>
+
+    <!-- Award 2 -->
+    <div class="group bg-white shadow-xl rounded-2xl p-8 border border-orange-100 hover:bg-orange-500 hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 cursor-pointer">
+
+      <div class="flex items-center gap-4 mb-5">
+
+        <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center group-hover:bg-white transition">
+          <i class="fa-solid fa-medal text-orange-500 text-2xl"></i>
+        </div>
+
+        <div>
+          <h3 class="text-2xl font-bold text-gray-800 group-hover:text-white transition">
+            Programming Contest
+          </h3>
+
+          <p class="text-orange-500 font-semibold group-hover:text-white transition">
+            Participation Award
+          </p>
+        </div>
+
+      </div>
+
+      <p class="text-gray-500 leading-relaxed group-hover:text-white transition">
+        Participated in coding and problem-solving competitions using C and C++ programming languages.
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+    <!-- RESUME SECTION -->
+    <section class="mt-28 w-full">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gray-800 to-orange-600 bg-clip-text text-transparent">
+          A Summary of My Resume
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-300 mx-auto rounded-full mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+        <!-- EDUCATION -->
+        <div>
+          <h3 class="text-3xl font-bold mb-8 flex items-center gap-3">
+            <i class="fa-solid fa-graduation-cap text-orange-500 text-3xl"></i>
+            My Education
+          </h3>
+          <div class="space-y-8">
+            <div class="border-l-4 border-orange-400 pl-6 pb-3 hover:bg-orange-50/50 rounded-r-xl transition-all duration-300">
+              <h4 class="text-2xl font-bold mb-2">SSC</h4>
+              <p class="text-orange-500 font-semibold mb-3">ST. Xaviers School / 2018 - 2020</p>
+              <p class="text-gray-500 leading-relaxed">Completed secondary education with a strong foundation in science, mathematics, and basic computer skills.</p>
+            </div>
+            <div class="border-l-4 border-orange-400 pl-6 pb-3 hover:bg-orange-50/50 rounded-r-xl transition-all duration-300">
+              <h4 class="text-2xl font-bold mb-2">HSC</h4>
+              <p class="text-orange-500 font-semibold mb-3">Chittagong Govt Model College/ 2021 - 2022</p>
+              <p class="text-gray-500 leading-relaxed">Completed higher secondary education in science.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div>
+          <h3 class="text-3xl font-bold mb-8 flex items-center gap-3">
+            <i class="fa-solid fa-briefcase text-orange-500 text-3xl"></i>
+            My Experience
+          </h3>
+          <div class="space-y-8">
+            <div class="border-l-4 border-orange-400 pl-6 pb-3 hover:bg-orange-50/50 rounded-r-xl transition-all duration-300">
+              <h4 class="text-2xl font-bold mb-2">HTML Developer</h4>
+              <p class="text-orange-500 font-semibold mb-3">Freelance / 2024 - Current</p>
+              <p class="text-gray-500 leading-relaxed">Creating responsive and well-structured web pages using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="border-l-4 border-orange-400 pl-6 pb-3 hover:bg-orange-50/50 rounded-r-xl transition-all duration-300">
+              <h4 class="text-2xl font-bold mb-2">Web Designer</h4>
+              <p class="text-orange-500 font-semibold mb-3">Freelance / 2023 - 2024</p>
+              <p class="text-gray-500 leading-relaxed">Designing modern, responsive and user-friendly website layouts.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-12">
+        <button class="btn bg-orange-500 text-white border-none hover:bg-orange-600 px-8 py-3 shadow-md hover:shadow-lg transition-all duration-300">
+          <i class="fa-solid fa-download"></i>
+          Download CV
+        </button>
+      </div>
+
+    </section>
+
+   <!-- CONTACT SECTION -->
+<section class="mt-28 bg-[#FFF8F3] rounded-2xl p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-2 gap-10 w-full">
+
+  <div>
+    <h2 class="text-3xl font-extrabold mb-3">Let's Connect</h2>
+    <p class="text-gray-500 text-sm mb-6">Fill out the form to contact me.</p>
+    <div class="flex gap-4 mb-6">
+      <a href="#"><img src="portfolio-resources-main/images/icons/facebook.png" alt="Facebook" class="w-8"></a>
+      <a href="#"><img src="portfolio-resources-main/images/icons/twitter.png" alt="Twitter" class="w-8"></a>
+      <a href="#"><img src="portfolio-resources-main/images/icons/insta.png" alt="Instagram" class="w-8"></a>
+    </div>
+    <div class="text-sm text-gray-600 space-y-2">
+      <p><i class="fa-regular fa-envelope text-orange-500 mr-2"></i>c241417@ugrad.iiuc.ac.bd</p>
+      <p><i class="fa-solid fa-location-dot text-orange-500 mr-2"></i>Chattogram, Bangladesh</p>
+    </div>
+  </div>
+
+  <div>
+    <h2 class="text-3xl font-extrabold mb-5">Message Me</h2>
+    <form class="space-y-4">
+      <input type="text" placeholder="Your Name" class="input input-bordered w-full">
+      <input type="email" placeholder="Your Email" class="input input-bordered w-full">
+      <textarea class="textarea textarea-bordered w-full h-32" placeholder="Message"></textarea>
+      <button class="btn bg-orange-500 text-white border-none hover:bg-orange-600 px-8">
+        <i class="fa-regular fa-paper-plane"></i> Send Message
+      </button>
+    </form>
+  </div>
+
+</section>
+  </main>
+
+ <!-- FOOTER -->
+<footer class="bg-[#FFF8F3] border-t border-orange-100 mt-16">
+  <div class="max-w-7xl mx-auto px-6 lg:px-20 py-8 flex flex-col md:flex-row justify-between items-start gap-6">
+
+    <div>
+      <h2 class="text-xl font-extrabold mb-1">Sami<span class="text-orange-500">a</span></h2>
+      <p class="text-gray-500 text-xs max-w-[220px]">Building clean, modern & responsive web apps with passion.</p>
+    </div>
+
+    <div>
+      <h3 class="text-sm font-bold mb-2 text-gray-800">Quick Links</h3>
+      <ul class="flex gap-4 text-xs text-gray-500">
+        <li><a href="#" class="hover:text-orange-500">Home</a></li>
+        <li><a href="#" class="hover:text-orange-500">About</a></li>
+        <li><a href="#" class="hover:text-orange-500">Projects</a></li>
+        <li><a href="#" class="hover:text-orange-500">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-sm font-bold mb-2 text-gray-800">Get in Touch</h3>
+      <div class="text-xs text-gray-500 space-y-1">
+        <p><i class="fa-solid fa-location-dot text-orange-500 mr-1"></i>Chattogram, Bangladesh</p>
+        <p><i class="fa-regular fa-envelope text-orange-500 mr-1"></i>c241417@ugrad.iiuc.ac.bd</p>
+        <p><i class="fa-solid fa-phone text-orange-500 mr-1"></i>+8801838905845</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="border-t border-orange-100 py-3 text-center text-xs text-gray-400">
+    © 2026 Samia Portfolio. Built with <i class="fa-solid fa-heart text-red-400"></i> using HTML, Tailwind & DaisyUI.
+  </div>
+</footer>
+<script>
+  const text = ["Web Developer","Frontend Designer","C++ Programmer"];
+  let i = 0, j = 0;
+
+  function type(){
+    document.getElementById("typing").innerText = text[i].slice(0,++j);
+    if(j === text[i].length){
+      i = (i+1) % text.length;
+      j = 0;
+    }
+    setTimeout(type,120);
+  }
+  type();
+</script>
 </body>
 </html>
